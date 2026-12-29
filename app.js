@@ -38,6 +38,7 @@
 
   $("tiles").innerHTML = CARDS.filter((c) => c.status === "운영중" && safeUrl(c.url)).slice(0, 4).map((c) =>
     `<li><a href="${esc(c.url)}" target="_blank" rel="noopener">${ARROW}${esc(c.title)}</a></li>`).join("");
+  $("tiles").style.setProperty("--n", $("tiles").children.length || 1);
   $("contacts").innerHTML = CONTACTS.map((c) =>
     `<li>${esc(c.name)} ${c.number ? tel(c.number) : '<span class="none">등록 예정</span>'}</li>`).join("");
   $("fields").innerHTML = FIELDS.map((f) => `<button type="button" data-f="${f}">${f}</button>`).join("");

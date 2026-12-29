@@ -29,15 +29,6 @@ const CONTACTS = [
 //    status: "운영중" 또는 "준비중" ("준비중"이면 눌리지 않습니다)
 const CARDS = [
   {
-    title: "MSDS 검색",
-    desc: "제품명, 제조사, 제품코드로 물질안전보건자료를 찾습니다.",
-    fields: ["산업보건", "연구실", "위험물"],
-    tags: ["물질안전보건자료", "화학물질", "경고표지", "GHS"],
-    audience: "누구나",
-    status: "운영중",
-    url: "https://msdsmoa.com/",
-  },
-  {
     title: "위험물 저장소 관리",
     desc: "위험물 반출입을 신청하고 신청 현황과 보관 현황을 확인합니다.",
     fields: ["위험물", "연구실"],
